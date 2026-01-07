@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e6e9ed;
+    line-height: 1.6;
+}
+
+/* Шапка */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    height: 30px;
+}
+
+.nav-desktop ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-desktop a {
+    text-decoration: none;
+    color: #666;
+    font-size: 0.9em;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.nav-desktop a:hover,
+.nav-desktop a.active {
+    color: #ff6b6b;
+    background: #f8f9fa;
+}
+
+.menu-toggle {
+    display: none; /* Приховуємо на десктопі */
+}
+
+/* Основний контент */
+.main-content {
+    max-width: 1200px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Блок 1: Бізнесмен */
+.hero-section {
+    width: 100%;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Блок 2: Будівля + текстовий блок */
+.course-section {
+    position: relative;
+    width: 100%;
+}
+
+.image-overlay {
+    position: relative;
+    width: 100%;
+}
+
+.building-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.text-box {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.text-box h1 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.text-box p {
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* Блок 3: Команда + текст + кнопка */
+.team-section {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.team-image {
+    width: 40%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.team-text {
+    flex: 1;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.team-text p {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.learn-more-btn {
+    padding: 10px 20px;
+    background: transparent;
+    border: 2px solid #666;
+    color: #666;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.learn-more-btn:hover {
+    background: #666;
+    color: white;
+}
+
+/* Підвал */
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+}
+
+/* Адаптивність — мобільна версія */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-desktop {
+        display: none; /* Приховуємо десктопне меню */
+    }
+
+    .menu-toggle {
+        display: block;
+        cursor: pointer;
+    }
+
+    .main-content {
+        padding: 10px;
+    }
+
+    .hero-image,
+    .building-image,
+    .team-image {
+        width: 100%;
+    }
+
+    .course-section {
+        position: static;
+    }
+
+    .image-overlay {
+        position: static;
+    }
+
+    .text-box {
+        position: static;
+        transform: none;
+        top: auto;
+        right: auto;
+        margin-top: 20px;
+        max-width: 100%;
+    }
+
+    .team-section {
+        flex-direction: column;
+    }
+
+    .team-image {
+        width: 100%;
+    }
+
+    .team-text {
+        width: 100%;
+    }
+}
